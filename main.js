@@ -193,16 +193,39 @@
     }, { passive: true });
   }
 
-  /* ── Contact form — no backend wired yet. Replace this handler once the form has an endpoint. ── */
+  /* ── Contact form: posts to Formspree once the form's action carries a real form ID ── */
   const form = $('#contactForm');
   const note = $('#formNote');
-  form.addEventListener('submit', (e) => {
+  const submitBtn = $('button[type="submit"]', form);
+  const endpoint = form.getAttribute('action') || '';
+  const connected = /^https:\/\/formspree\.io\/f\/[a-z0-9]+$/i.test(endpoint) && !endpoint.includes('YOUR_FORM_ID');
+  const say = (msg, state) => {
+    note.textContent = msg;
+    note.classList.toggle('is-ok', state === 'ok');
+    note.classList.toggle('is-err', state === 'err');
+  };
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!form.checkValidity()) {
-      note.textContent = 'Please add your name and a valid work email.';
+      say('Please add your name and a valid work email.', 'err');
       return;
     }
-    note.textContent = 'This form is not connected yet — it needs an endpoint before launch.';
+    if (!connected) {
+      say('This form is not connected yet — it needs a Formspree form ID before launch.', 'err');
+      return;
+    }
+    submitBtn.disabled = true;
+    say('Sending…');
+    try {
+      const res = await fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      if (!res.ok) throw new Error(String(res.status));
+      form.reset();
+      say('Thank you — your message is on its way. We will be in touch shortly.', 'ok');
+    } catch (err) {
+      say('Sorry, that did not send. Please try again in a moment.', 'err');
+    } finally {
+      submitBtn.disabled = false;
+    }
   });
 
   $('#yr').textContent = new Date().getFullYear();

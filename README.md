@@ -19,4 +19,4 @@ Hosted on GitHub Pages from the `main` branch. Every push to `main` redeploys th
 ## Before launch
 
 - Remove the temporary `noindex` robots tag in `index.html` when the domain points here.
-- Connect the contact form to an endpoint (see the TODO in `index.html`).
+- Put the Formspree form ID into the contact form's `action` in `index.html` (replace `YOUR_FORM_ID`).
