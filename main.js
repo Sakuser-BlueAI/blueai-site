@@ -193,12 +193,12 @@
     }, { passive: true });
   }
 
-  /* ── Contact form: posts to Formspree once the form's action carries a real form ID ── */
+  /* ── Contact form: posts to Web3Forms once the hidden access_key field holds a real key ── */
   const form = $('#contactForm');
   const note = $('#formNote');
   const submitBtn = $('button[type="submit"]', form);
-  const endpoint = form.getAttribute('action') || '';
-  const connected = /^https:\/\/formspree\.io\/f\/[a-z0-9]+$/i.test(endpoint) && !endpoint.includes('YOUR_FORM_ID');
+  const endpoint = form.getAttribute('action');
+  const connected = /^[0-9a-f-]{20,}$/i.test(form.elements.access_key.value);
   const say = (msg, state) => {
     note.textContent = msg;
     note.classList.toggle('is-ok', state === 'ok');
@@ -211,14 +211,19 @@
       return;
     }
     if (!connected) {
-      say('This form is not connected yet — it needs a Formspree form ID before launch.', 'err');
+      say('This form is not connected yet — it needs an access key before launch.', 'err');
       return;
     }
     submitBtn.disabled = true;
     say('Sending…');
     try {
-      const res = await fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-      if (!res.ok) throw new Error(String(res.status));
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok || !json.success) throw new Error(String(res.status));
       form.reset();
       say('Thank you — your message is on its way. We will be in touch shortly.', 'ok');
     } catch (err) {

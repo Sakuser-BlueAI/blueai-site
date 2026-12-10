@@ -428,10 +428,12 @@
       <h2>Tell us what you're building.</h2>
       <p>Whether you need expert data for a model, a partner for an AI initiative, or a look at OpsFlow, we'll get you to the right team.</p>
     </div>
-    <!-- Formspree: replace YOUR_FORM_ID below with the form ID from formspree.io (the part after /f/). -->
-    <form class="form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="post" novalidate>
-      <input type="hidden" name="_subject" value="New enquiry from blueai.tech">
-      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <!-- Web3Forms: replace YOUR_ACCESS_KEY below with the access key emailed by web3forms.com. The key is public by design. -->
+    <form class="form" id="contactForm" action="https://api.web3forms.com/submit" method="post" novalidate>
+      <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+      <input type="hidden" name="subject" value="New enquiry from blueai.tech">
+      <input type="hidden" name="from_name" value="BlueAI website">
+      <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="form__row">
         <label>Name<input name="name" type="text" autocomplete="name" required></label>
         <label>Work email<input name="email" type="email" autocomplete="email" required></label>
