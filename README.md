@@ -18,5 +18,4 @@ Hosted on GitHub Pages from the `main` branch. Every push to `main` redeploys th
 
 ## Before launch
 
-- Remove the temporary `noindex` robots tag in `index.html` when the domain points here.
 - Put the Web3Forms access key into the contact form's hidden `access_key` field in `index.html` (replace `YOUR_ACCESS_KEY`).
