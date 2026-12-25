@@ -3,477 +3,359 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BlueAI — Software, AI data and consulting for the teams building AI</title>
-<meta name="description" content="BlueAI is a technology company with two arms: a software business behind the OpsFlow platform, and an AI services business delivering expert data, evaluation and consulting to AI labs and enterprises.">
-<meta name="theme-color" content="#060912">
-<meta property="og:title" content="BlueAI — Software, AI data and consulting">
-<meta property="og:description" content="The software, expert data and consulting behind better AI. Trusted by Big Tech, enterprise and retail teams.">
+<title>BlueAI: software, expert data and AI consulting</title>
+<meta name="description" content="BlueAI has two arms: a software business behind the OpsFlow platform, and an AI services business delivering expert data, evaluation and consulting to AI labs and enterprises.">
+<link rel="canonical" href="https://blueai.tech/">
+<meta name="theme-color" content="#1f5bff">
+<meta property="og:site_name" content="BlueAI">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://blueai.tech/">
-<meta property="og:image" content="https://blueai.tech/assets/og-image.png">
+<meta property="og:title" content="BlueAI: software, expert data and AI consulting">
+<meta property="og:description" content="The software, expert data and consulting behind better AI.">
+<meta property="og:image" content="https://blueai.tech/assets/og-image-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BlueAI: the software, data and expertise behind better AI.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<!-- Marks the page as scripted before first paint, so motion start states never hide content without JS -->
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Anek+Gujarati:wght@400&amp;text=BlueAI&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/aneklatin/v11/co3DmWZulTRoU4a8dqrWo6TpplLh4Uw.woff2">
+<!-- Anek Gujarati draws the logo word only, so it loads without blocking the page -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Gujarati:wght@400&amp;text=BlueAI&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Gujarati:wght@400&amp;text=BlueAI&amp;display=swap"></noscript>
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"BlueAI","url":"https://blueai.tech/","logo":"https://blueai.tech/assets/apple-touch-icon.png","description":"BlueAI has two arms: a software business behind the OpsFlow platform, and an AI services business delivering expert data, evaluation and consulting to AI labs and enterprises."}
+</script>
+<script src="main.js" defer></script>
 </head>
 <body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <radialGradient id="starG"><stop offset="0" stop-color="#16c6ff"/><stop offset=".45" stop-color="#1b8fff"/><stop offset="1" stop-color="#5a4dff"/></radialGradient>
+  <path id="star" d="M12 1l2.2 8.8L23 12l-8.8 2.2L12 23l-2.2-8.8L1 12l8.8-2.2z"/>
+</defs></svg>
 
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
-  <div class="wrap nav__in">
-    <a class="logo" href="#top" aria-label="BlueAI home">
-      <span class="logo__word">BlueAI</span>
-      <svg class="logo__star" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="starG" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#16c6ff"/><stop offset=".45" stop-color="#1b8fff"/><stop offset="1" stop-color="#5a4dff"/></radialGradient></defs><path fill="url(#starG)" d="M12 1l2.2 8.8L23 12l-8.8 2.2L12 23l-2.2-8.8L1 12l8.8-2.2z"/></svg>
-    </a>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="BlueAI home"><span>BlueAI</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></a>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i></i><i></i></button>
     <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#services">Services</a>
       <a href="#software">Software</a>
-      <a href="#services">AI Services</a>
       <a href="#clients">Clients</a>
-      <a href="#industries">Industries</a>
       <a href="#security">Security</a>
-      <a class="btn btn--sm nav__cta" href="#contact">Talk to us</a>
+      <a class="btn btn--blue btn--sm" href="#contact">Talk to us</a>
     </nav>
-    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span>
-    </button>
   </div>
-  <div class="nav__progress" id="navProgress" aria-hidden="true"></div>
 </header>
 
 <main id="main">
 
-<!-- ───────── HERO ───────── -->
-<section class="hero" id="top">
-  <div class="hero__aurora" aria-hidden="true"><i></i><i></i></div>
-  <div class="hero__grid" aria-hidden="true">
-    <span class="beam beam--h" style="--row:3;--dur:9s;--del:0s"></span>
-    <span class="beam beam--h" style="--row:7;--dur:12s;--del:4s"></span>
-    <span class="beam beam--v" style="--col:9;--dur:10s;--del:2s"></span>
-    <span class="beam beam--v" style="--col:16;--dur:13s;--del:6s"></span>
+<!-- ───────── Hero ───────── -->
+<section class="hero on-dark" id="top">
+  <div class="wrap hero__top hero__cols">
+    <h1><span>The software, </span><span>data and expertise </span><span>behind better&nbsp;AI.</span></h1>
+    <div class="trust" style="--i:1">
+      <p>Clients include</p>
+      <ul><li>Google</li><li>Meta</li></ul>
+      <p class="trust__more">plus enterprise and retail teams across other industries</p>
+    </div>
   </div>
-  <div class="hero__spot" aria-hidden="true"></div>
+  <div class="hero__low">
+    <div class="cross" aria-hidden="true"><b class="axis ax-l"></b><b class="axis ax-r"></b><b class="axis ax-u"></b><b class="axis ax-d"></b><svg class="star" viewBox="0 0 24 24"><use href="#star"/></svg></div>
+    <div class="wrap hero__grid">
+      <div class="drawer">
+        <!-- Example figures, not live data. They stay constant and keep the caption. -->
+        <figure class="console" aria-label="OpsFlow, illustrative product view">
+          <figcaption class="console__bar"><b>OpsFlow programs</b><span>Illustrative product view</span></figcaption>
+          <dl class="kpis">
+            <div><dt>QA pass rate</dt><dd data-roll>98.4%</dd></div>
+            <div><dt>On-time delivery</dt><dd data-roll>99.1%</dd></div>
+            <div><dt>Active experts</dt><dd data-roll>~1,240</dd></div>
+            <div class="thr-cell"><dt>Throughput, last 7 days</dt><dd class="thr"><span data-roll>+12%</span>
+              <svg class="spark" viewBox="0 0 200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 38C15 37 20 34 33 35S55 28 67 29 90 31 100 24s23-2 34-6 23 3 33-6 23-3 33-7" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg></dd></div>
+          </dl>
+          <ul class="rows">
+            <li><b>Code reasoning eval</b><span>Frontier lab</span><div class="bar"><i style="--v:.82;--i:0"></i></div><span>On track</span></li>
+            <li><b>Multilingual fine-tuning set</b><span>Big Tech</span><div class="bar"><i style="--v:.64;--i:1"></i></div><span>On track</span></li>
+            <li><b>Catalog enrichment</b><span>Retail</span><div class="bar"><i style="--v:.91;--i:2"></i></div><span>In review</span></li>
+            <li><b>Claims triage assistant</b><span>Insurance</span><div class="bar"><i style="--v:.38;--i:3"></i></div><span>Ramping</span></li>
+          </ul>
+        </figure>
+      </div>
+      <div class="hero__side">
+        <p class="lede" style="--i:1">Our software arm builds OpsFlow, the platform that runs large AI programs. Our services arm supplies the expert data, evaluation and consulting that go into them.</p>
+        <div class="cta" style="--i:2"><a class="btn btn--white" href="#contact">Talk to us</a><a class="btn btn--line" href="#services">See our services</a></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <div class="wrap hero__in">
-    <div class="hero__copy">
-      <p class="eyebrow eyebrow--light up" style="--d:.05s"><span class="dot"></span>Software · AI data · Consulting</p>
-      <h1 aria-label="The software, data and expertise behind better AI.">
-        <span class="w" style="--i:0" aria-hidden="true">The</span>
-        <span class="w" style="--i:1" aria-hidden="true">software,</span>
-        <span class="w" style="--i:2" aria-hidden="true">data</span>
-        <span class="w" style="--i:3" aria-hidden="true">and</span>
-        <span class="w" style="--i:4" aria-hidden="true">expertise</span>
-        <span class="w" style="--i:5" aria-hidden="true">behind</span>
-        <span class="w grad" style="--i:6" aria-hidden="true">better&nbsp;AI.</span>
-      </h1>
-      <p class="hero__lede up" style="--d:.55s">BlueAI runs two businesses under one standard. Our software arm builds OpsFlow, the platform that runs large-scale AI programs. Our services arm gives AI labs and enterprises the expert data, evaluation and consulting they need to ship better models.</p>
-      <div class="hero__cta up" style="--d:.7s">
-        <a class="btn btn--primary" href="#contact">Start a project <span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn btn--ghost" href="#services">See what we deliver <span class="arr" aria-hidden="true">→</span></a>
+<!-- ───────── Two arms ───────── -->
+<section class="wrap bridge" id="company">
+  <h2 class="title-m">Most vendors sell you a tool or sell you people. <br>We build the platform and run the programs on it.</h2>
+  <div class="arms" data-draw>
+    <a href="#services"><h3>BlueAI Services</h3><p>Expert human data, evaluation and hands-on consulting for AI labs and enterprises, delivered by vetted specialists.</p></a>
+    <a href="#software"><h3 style="--i:1">BlueAI Software</h3><p>OpsFlow brings talent, data, workflows and finances into one system, with live dashboards for everyone involved.</p></a>
+  </div>
+</section>
+
+<!-- ───────── Services ───────── -->
+<section id="services">
+  <div class="wrap svc__head">
+    <h2 class="title-l">What a model team needs between a research idea and a release.</h2>
+    <p class="lede">At BlueAI Services, domain specialists write the training data, review it, and grade what the model does with it.</p>
+  </div>
+
+  <!-- A worked example of an expert evaluation. The visitor can change the scores. -->
+  <form class="task" id="task" aria-label="Example evaluation task" autocomplete="off" onsubmit="return false">
+    <div class="wrap">
+      <p class="task__cap"><b>Example task,</b> written for this page. It is not client work.</p>
+      <h3 class="title-m">A fraud check is right on 99% of payments, and 1 in 100 payments is fraud. The check flags a payment. How likely is it to be fraud?</h3>
+      <div class="answers">
+        <div>
+          <h4>Answer A</h4>
+          <strong>50%</strong>
+          <p>In 10,000 payments, 100 are fraud and the check flags 99 of them. It also flags 99 of the 9,900 honest ones. So 99 of the 198 flagged payments are fraud.</p>
+        </div>
+        <div>
+          <h4>Answer B</h4>
+          <strong><span class="fix"><s>99%</s><ins><span class="sr">The reviewer corrects it to </span>50%</ins></span></strong>
+          <p>The check is right 99% of the time. So when it flags a payment, there is a 99% chance that the payment is fraud.</p>
+        </div>
+      </div>
+
+      <div class="scale" id="scale" style="--p:.6667;--turn:1">
+        <div class="scale__track" aria-hidden="true">
+          <b class="axis"></b>
+          <i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i><i style="--k:6"></i>
+          <div class="scale__ptr"><svg class="star" viewBox="0 0 24 24"><use href="#star"/></svg></div>
+        </div>
+        <div class="scale__ends"><span>A is much better</span><strong class="verdict" id="verdict" role="status" tabindex="-1">A is better</strong><span>B is much better</span></div>
+      </div>
+
+      <div class="grade">
+        <div>
+          <div class="crit" role="radiogroup" aria-labelledby="q1" data-w="3"><p class="crit__q" id="q1">Reaches the right result <small>Counts three times</small></p><div class="seg"><label><input type="radio" name="c1" value="1" checked>A</label><label><input type="radio" name="c1" value="0">Equal</label><label><input type="radio" name="c1" value="-1">B</label></div></div>
+          <div class="crit" role="radiogroup" aria-labelledby="q2" data-w="2"><p class="crit__q" id="q2">Uses every fact in the question <small>Counts twice</small></p><div class="seg"><label><input type="radio" name="c2" value="1" checked>A</label><label><input type="radio" name="c2" value="0">Equal</label><label><input type="radio" name="c2" value="-1">B</label></div></div>
+          <div class="crit" role="radiogroup" aria-labelledby="q3" data-w="2"><p class="crit__q" id="q3">Explains its reasoning <small>Counts twice</small></p><div class="seg"><label><input type="radio" name="c3" value="1">A</label><label><input type="radio" name="c3" value="0" checked>Equal</label><label><input type="radio" name="c3" value="-1">B</label></div></div>
+          <div class="crit" role="radiogroup" aria-labelledby="q4" data-w="1"><p class="crit__q" id="q4">Easy to read</p><div class="seg"><label><input type="radio" name="c4" value="1">A</label><label><input type="radio" name="c4" value="0">Equal</label><label><input type="radio" name="c4" value="-1" checked>B</label></div></div>
+        </div>
+        <div class="note">
+          <h4>Reviewer’s note</h4>
+          <p>B forgets that fraud is rare. The check flags just as many honest payments. B reads more easily than A, but it is wrong.</p>
+          <button type="button" id="restore" hidden>Restore the reviewer’s scores</button>
+        </div>
+      </div>
+    </div>
+  </form>
+
+  <div class="wrap index">
+    <section aria-labelledby="ix1">
+      <header><h3 class="title-m" id="ix1">AI data and evaluation</h3><p>For AI labs and model teams</p></header>
+      <div><h4>Expert human data</h4><p>Training and fine-tuning data written and reviewed by domain specialists, with particular depth in code, mathematics and localization.</p></div>
+      <div><h4>Model evaluation</h4><p>Rubric design, side-by-side comparison and graded reasoning you can use for release decisions.</p></div>
+      <div><h4>Red teaming and QA</h4><p>Adversarial testing and layered review that find failures before your users do.</p></div>
+      <div><h4>Managed expert teams</h4><p>Dedicated teams recruited through a selective process, deployed quickly and held to your throughput and quality targets.</p></div>
+    </section>
+    <section aria-labelledby="ix2">
+      <header><h3 class="title-m" id="ix2">AI consulting</h3><p>For enterprises and the public sector</p></header>
+      <div><h4>Strategy and roadmap</h4><p>Where AI creates measurable value in your operation, what to build first, and what it takes to run in production.</p></div>
+      <div><h4>Custom models</h4><p>LLMs fine-tuned to your data, language and domain, in the cloud or deployed locally.</p></div>
+      <div><h4>Automation and integration</h4><p>AI built into the workflows you already run: claims, catalog, support, analytics and back office.</p></div>
+      <div><h4>Operations support</h4><p>BPO and data operations teams that keep AI systems supplied, monitored and improving after launch.</p></div>
+    </section>
+  </div>
+</section>
+
+<!-- ───────── Software ───────── -->
+<section class="soft on-dark" id="software">
+  <div class="wrap">
+    <div class="soft__head">
+      <h2 class="title-l">OpsFlow runs every BlueAI program.</h2>
+      <div>
+        <p class="lede">OpsFlow is the product of BlueAI Software. Talent pools, datasets, workflows and budgets sit in one place, so you can see where your work stands at every step.</p>
+        <a class="btn btn--blue" href="#contact" data-interest="OpsFlow">Request an OpsFlow walkthrough</a>
       </div>
     </div>
 
-    <!-- Product console (illustrative) -->
-    <div class="hero__visual up" style="--d:.45s">
-      <figure class="console" id="console" aria-label="Illustrative view of the OpsFlow platform">
-        <div class="console__bar">
-          <span class="console__dots"><i></i><i></i><i></i></span>
-          <span class="console__title">OpsFlow / Programs</span>
-          <span class="console__live"><i></i>Live</span>
-        </div>
-        <div class="console__body">
-          <div class="console__kpis">
-            <div><small>QA pass rate</small><strong><span data-count="98.4" data-dec="1">98.4</span>%</strong><em class="up-tick">▲ 0.6</em></div>
-            <div><small>On-time delivery</small><strong><span data-count="99.1" data-dec="1">99.1</span>%</strong><em class="up-tick">▲ 0.3</em></div>
-            <div><small>Active experts</small><strong><span data-count="1240" id="kpiExperts">1,240</span></strong><em>this week</em></div>
-          </div>
+    <div class="pipe" id="pipe" style="--step:4">
+      <div class="pipe__track" aria-hidden="true"><b class="axis"></b><b class="pipe__done"></b><div class="pipe__ptr"><svg class="star" viewBox="0 0 24 24"><use href="#star"/></svg></div></div>
+      <div class="tabs" role="tablist" aria-label="How a program moves through OpsFlow">
+        <button class="tab" role="tab" type="button" id="t0" aria-controls="view" aria-selected="false"><b>Scope</b><span>Program, rubric and targets defined</span></button>
+        <button class="tab" role="tab" type="button" id="t1" aria-controls="view" aria-selected="false"><b>Staff</b><span>Vetted experts matched and deployed</span></button>
+        <button class="tab" role="tab" type="button" id="t2" aria-controls="view" aria-selected="false"><b>Produce</b><span>Work tracked task by task</span></button>
+        <button class="tab" role="tab" type="button" id="t3" aria-controls="view" aria-selected="false"><b>Review</b><span>Layered QA before anything ships</span></button>
+        <button class="tab" role="tab" type="button" id="t4" aria-controls="view" aria-selected="true"><b>Deliver</b><span>Data, reports and live spend</span></button>
+      </div>
+    </div>
 
-          <div class="console__chart">
-            <div class="console__chartHead"><small>Throughput · last 7 days</small><em class="up-tick">▲ 12%</em></div>
-            <div class="console__chartClip">
-              <svg viewBox="0 0 400 64" preserveAspectRatio="none" aria-hidden="true">
-                <defs>
-                  <linearGradient id="spark" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#4f83ff" stop-opacity=".45"/>
-                    <stop offset="1" stop-color="#4f83ff" stop-opacity="0"/>
-                  </linearGradient>
-                </defs>
-                <path d="M0 50 C30 48 40 44 66 45 S110 34 134 36 S180 40 200 30 S246 28 268 22 S314 26 334 15 S380 12 400 7 V64 H0 Z" fill="url(#spark)"/>
-                <path d="M0 50 C30 48 40 44 66 45 S110 34 134 36 S180 40 200 30 S246 28 268 22 S314 26 334 15 S380 12 400 7" fill="none" stroke="#6fe3ff" stroke-width="2" vector-effect="non-scaling-stroke"/>
-              </svg>
-            </div>
-          </div>
-
-          <ul class="console__rows">
-            <li>
-              <div><b>Code reasoning eval</b><small>Frontier lab · Evaluation</small></div>
-              <div class="bar"><i style="--w:82%;--bd:.9s"></i></div>
-              <span class="pill pill--ok">On track</span>
-            </li>
-            <li>
-              <div><b>Multilingual fine-tuning set</b><small>Big Tech · Expert data</small></div>
-              <div class="bar"><i style="--w:64%;--bd:1s"></i></div>
-              <span class="pill pill--ok">On track</span>
-            </li>
-            <li>
-              <div><b>Catalog enrichment</b><small>Retail · Data operations</small></div>
-              <div class="bar"><i style="--w:91%;--bd:1.1s"></i></div>
-              <span class="pill pill--rev">In review</span>
-            </li>
-            <li>
-              <div><b>Claims triage assistant</b><small>Insurance · Consulting</small></div>
-              <div class="bar"><i style="--w:38%;--bd:1.2s"></i></div>
-              <span class="pill pill--new">Ramping</span>
-            </li>
+    <!-- Example content only. The screens for each stage and program are in main.js. -->
+    <figure class="opsv" id="opsv" aria-label="OpsFlow, illustrative product view">
+      <figcaption class="console__bar"><b>OpsFlow</b><span>Illustrative product view, example content</span></figcaption>
+      <div class="opsv__body">
+        <fieldset class="progs" id="progs">
+          <legend class="sr">Example program</legend>
+          <label><input type="radio" name="prog" autocomplete="off" value="0" checked><b>Code reasoning eval</b><span>Frontier lab</span></label>
+          <label><input type="radio" name="prog" autocomplete="off" value="1"><b>Multilingual fine-tuning set</b><span>Big Tech</span></label>
+          <label><input type="radio" name="prog" autocomplete="off" value="2"><b>Catalog enrichment</b><span>Retail</span></label>
+          <label><input type="radio" name="prog" autocomplete="off" value="3"><b>Claims triage assistant</b><span>Insurance</span></label>
+        </fieldset>
+        <div class="view" id="view" role="tabpanel" aria-labelledby="t4" tabindex="0">
+          <h3>Delivery</h3>
+          <p class="big">What the program produced, how it was checked and what it cost.</p>
+          <h4>In this delivery</h4>
+          <ul>
+            <li><span>Graded comparisons</span><span class="ok">Ready to download</span></li>
+            <li><span>Quality report</span><span class="ok">Ready to download</span></li>
+            <li><span>Spend report</span><span>Emailed on schedule</span></li>
           </ul>
         </div>
-        <figcaption>Illustrative product view</figcaption>
-      </figure>
-    </div>
-  </div>
+      </div>
+    </figure>
 
-  <!-- Trust bar -->
-  <div class="wrap trust up" style="--d:.9s">
-    <p class="trust__label">Trusted by teams at</p>
-    <ul class="trust__marks">
-      <li class="mark">Google</li>
-      <li class="mark">Meta</li>
-      <li class="mark mark--seg">Frontier AI labs</li>
-      <li class="mark mark--seg">Global retailers</li>
-      <li class="mark mark--seg">Insurers &amp; banks</li>
-      <li class="mark mark--seg">Public sector</li>
+    <ul class="facts">
+      <li><b>New work, same process</b>Stand up a new workstream and assign vetted talent without rebuilding the process each time.</li>
+      <li><b>Live dashboards and reports</b>Follow performance and finances as work happens. Download reports, or have them emailed.</li>
+      <li><b>Requests in the platform</b>Flag an issue or ask for more capacity, and see it handled.</li>
     </ul>
   </div>
 </section>
 
-<!-- ───────── TWO ARMS ───────── -->
-<section class="section" id="company">
+<!-- ───────── Clients and industries ───────── -->
+<section class="clients" id="clients">
   <div class="wrap">
     <div class="head">
-      <p class="eyebrow">Company</p>
-      <h2>Two businesses. One standard of delivery.</h2>
-      <p class="head__sub">Most vendors either sell you a tool or sell you people. BlueAI builds the platform and runs the programs on it, so the software is proven on real work and the work is measured in real time.</p>
+      <h2 class="title-l">From frontier labs to the front of the store.</h2>
+      <p class="lede">One delivery model serves some of the largest technology companies in the world, along with enterprise and retail clients in other industries.</p>
     </div>
-
-    <div class="arms">
-      <a class="arm arm--dark glow" href="#software">
-        <span class="arm__tag">BlueAI Software</span>
-        <h3>The platform that runs AI programs at scale.</h3>
-        <p>OpsFlow brings talent, data, workflows and finances into one system, with live dashboards for every stakeholder.</p>
-        <ul>
-          <li>Talent pools and data in one place</li>
-          <li>Workflow and project status tracking</li>
-          <li>Live performance and financial reporting</li>
-        </ul>
-        <span class="arm__go">Explore OpsFlow <i aria-hidden="true">→</i></span>
-      </a>
-      <a class="arm glow" href="#services">
-        <span class="arm__tag">BlueAI Services</span>
-        <h3>What AI labs and enterprises need to build better models.</h3>
-        <p>Expert human data, evaluation, and hands-on consulting, delivered by vetted specialists and structured around your program.</p>
-        <ul>
-          <li>AI data and evaluation for model builders</li>
-          <li>AI consulting and custom model work</li>
-          <li>Managed delivery teams, sized to the job</li>
-        </ul>
-        <span class="arm__go">Explore AI Services <i aria-hidden="true">→</i></span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- Capability ticker (decorative — the same items are listed in the sections below) -->
-<div class="ticker" aria-hidden="true">
-  <div class="ticker__track">
-    <ul>
-      <li>Expert human data</li><li>Model evaluation</li><li>Red teaming</li><li>Fine-tuning data</li><li>Code generation</li><li>Mathematics</li><li>Localization</li><li>Custom models</li><li>Workflow automation</li><li>Data operations</li>
-    </ul>
-    <ul>
-      <li>Expert human data</li><li>Model evaluation</li><li>Red teaming</li><li>Fine-tuning data</li><li>Code generation</li><li>Mathematics</li><li>Localization</li><li>Custom models</li><li>Workflow automation</li><li>Data operations</li>
-    </ul>
-  </div>
-</div>
-
-<!-- ───────── AI SERVICES ───────── -->
-<section class="section section--tint" id="services">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">AI Services</p>
-      <h2>Everything a model team needs between a research idea and a better model.</h2>
-      <p class="head__sub">We work with the teams training and deploying large language models. The work is specialised, the quality bar is high, and timelines are short. That is what we are built for.</p>
-    </div>
-
-    <div class="split">
-      <div class="split__col">
-        <h3 class="split__title"><span>01</span>AI Data &amp; Evaluation</h3>
-        <p class="split__sub">For AI labs and model teams</p>
-        <div class="cards">
-          <article class="card glow">
-            <span class="card__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span>
-            <h4>Expert human data</h4>
-            <p>Training and fine-tuning data written and reviewed by domain specialists, with particular depth in code generation, mathematics and localization.</p>
-          </article>
-          <article class="card glow">
-            <span class="card__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></span>
-            <h4>Model evaluation</h4>
-            <p>Structured human evaluation of model outputs: rubric design, side-by-side comparison, and graded reasoning you can trust for release decisions.</p>
-          </article>
-          <article class="card glow">
-            <span class="card__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span>
-            <h4>Red teaming &amp; QA</h4>
-            <p>Adversarial testing and layered quality review that surface failure modes before your users do.</p>
-          </article>
-          <article class="card glow">
-            <span class="card__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.300 2.700-6 6-6s6 2.700 6 6"/><circle cx="17" cy="9" r="2.500"/><path d="M16.500 14.200c2.600.500 4.500 2.900 4.500 5.800"/></svg></span>
-            <h4>Managed expert teams</h4>
-            <p>Dedicated teams recruited through a selective process, deployed fast, and held to your throughput and quality targets.</p>
-          </article>
-        </div>
-      </div>
-
-      <div class="split__col">
-        <h3 class="split__title"><span>02</span>AI Consulting</h3>
-        <p class="split__sub">For enterprises and public sector</p>
-        <div class="cards">
-          <article class="card glow">
-            <span class="card__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></svg></span>
-            <h4>Strategy &amp; roadmap</h4>
-            <p>Where AI creates measurable value in your operation, what to build first, and what it will take to run in production.</p>
-          </article>
-          <article class="card glow">
-            <span class="card__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 12l9 5 9-5M3 16l9 5 9-5"/></svg></span>
-            <h4>Custom models</h4>
-            <p>LLMs fine-tuned and adapted to your data, your language and your domain, in the cloud or deployed locally.</p>
-          </article>
-          <article class="card glow">
-            <span class="card__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1.500"/><rect x="15" y="15" width="6" height="6" rx="1.500"/><path d="M9 6h6a3 3 0 0 1 3 3v6M6 9v6a3 3 0 0 0 3 3h6"/></svg></span>
-            <h4>Automation &amp; integration</h4>
-            <p>AI built into the workflows you already run: claims, catalog, support, analytics and back-office operations.</p>
-          </article>
-          <article class="card glow">
-            <span class="card__ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.300 4.900M4 12a8 8 0 0 1 14.300-4.900"/><path d="M18.500 3v4.500H14M5.500 21v-4.500H10"/></svg></span>
-            <h4>Operations support</h4>
-            <p>BPO and data operations teams that keep AI systems supplied, monitored and improving after launch.</p>
-          </article>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ───────── SOFTWARE / OPSFLOW ───────── -->
-<section class="section section--dark section--product" id="software">
-  <div class="wrap product">
-    <div class="product__copy">
-      <p class="eyebrow eyebrow--light">BlueAI Software</p>
-      <h2>OpsFlow</h2>
-      <p class="product__lede">The project deployment and resources platform behind every BlueAI program, and the reason our clients always know exactly where their work stands.</p>
-      <dl class="feat">
-        <div><dt>One system of record</dt><dd>Talent pools, datasets, workflows and budgets managed in a single place instead of a dozen spreadsheets.</dd></div>
-        <div><dt>Deploy in days</dt><dd>Stand up a new workstream, assign vetted talent and start tracking output without rebuilding process each time.</dd></div>
-        <div><dt>Live visibility</dt><dd>Performance and financial dashboards update as work happens. Download reports or have them emailed on a schedule.</dd></div>
-        <div><dt>Direct line to delivery</dt><dd>Flag an issue or request an expansion from inside the platform and see it actioned.</dd></div>
-      </dl>
-      <a class="btn btn--primary" href="#contact">Request a walkthrough <span class="arr" aria-hidden="true">→</span></a>
-    </div>
-
-    <ol class="flow" id="flow" aria-label="How work moves through OpsFlow">
-      <li class="flow__step"><span>01</span><b>Scope</b><small>Program, rubric and targets defined</small></li>
-      <li class="flow__step"><span>02</span><b>Staff</b><small>Vetted experts matched and deployed</small></li>
-      <li class="flow__step"><span>03</span><b>Produce</b><small>Work tracked task by task</small></li>
-      <li class="flow__step"><span>04</span><b>Review</b><small>Layered QA before anything ships</small></li>
-      <li class="flow__step is-active"><span>05</span><b>Deliver</b><small>Data, reports and spend, live</small></li>
-    </ol>
-  </div>
-</section>
-
-<!-- ───────── CLIENTS ───────── -->
-<section class="section" id="clients">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Clients</p>
-      <h2>From frontier labs to the front of the store.</h2>
-      <p class="head__sub">The same delivery model serves the largest technology companies in the world and operators in retail, insurance, finance and government.</p>
-    </div>
-
-    <div class="clients">
-      <div class="clients__lead">
-        <div class="logoTile glow"><span class="mark mark--lg">Google</span></div>
-        <div class="logoTile glow"><span class="mark mark--lg">Meta</span></div>
-      </div>
-      <ul class="clients__segs">
-        <li class="glow"><b>Big Tech &amp; AI labs</b><span>Training data, evaluation and expert teams for model development.</span></li>
-        <li class="glow"><b>Enterprise</b><span>Custom models, automation and AI roadmaps for large organisations.</span></li>
-        <li class="glow"><b>Retail &amp; consumer</b><span>Catalog, personalisation and customer experience at volume.</span></li>
-        <li class="glow"><b>Regulated industries</b><span>Insurance, financial services and government programs with strict controls.</span></li>
+    <ul class="names" aria-label="Clients include"><li>Google</li><li>Meta</li></ul>
+    <div class="inds" id="industries">
+      <h3 class="sr">Industries we work in</h3>
+      <ul>
+        <li data-draw><h4 class="title-m">Software and AI</h4><p>LLM fine-tuning for code, math and localization, plus task automation and predictive analytics.</p></li>
+        <li data-draw><h4 class="title-m">Retail and e-commerce</h4><p>Catalog data, search, personalization and service automation at volume.</p></li>
+        <li data-draw><h4 class="title-m">Insurance</h4><p>Risk assessment, fraud detection, claims automation and customer service.</p></li>
+        <li data-draw><h4 class="title-m">Financial services</h4><p>Predictive analytics and risk management, built around compliance.</p></li>
+        <li data-draw><h4 class="title-m">Consumer apps</h4><p>Personalization and automation built into the product.</p></li>
+        <li data-draw><h4 class="title-m">Hardware</h4><p>AI-assisted design and manufacturing, cloud compute and local LLM deployment.</p></li>
+        <li data-draw><h4 class="title-m">State and federal government</h4><p>Leaner administrative processes, better public services and stronger cybersecurity.</p></li>
       </ul>
+      <p class="inds__more">Don’t see your industry? Most of our programs start with a problem, not a category. <a class="tl" href="#contact">Talk to us</a></p>
     </div>
   </div>
 </section>
 
-<!-- ───────── WHY ───────── -->
-<section class="section section--tint" id="why">
+<!-- ───────── Why ───────── -->
+<section class="why" id="why">
   <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">How we outperform</p>
-      <h2>Selective talent, lean teams, and nothing you don't need.</h2>
-    </div>
-
-    <div class="why">
-      <div class="why__stat">
-        <strong aria-label="Under 6 percent">&lt;<span data-count="6">6</span>%</strong>
-        <span>of applicants are admitted to the BlueAI expert network.</span>
-      </div>
-      <div class="why__list">
-        <article class="glow">
-          <h3 class="h4">The most selective bench</h3>
-          <p>A rigorous admission process and low turnover mean the people who start your program are the people who finish it.</p>
-        </article>
-        <article class="glow">
-          <h3 class="h4">Org design that fits the work</h3>
-          <p>Every program gets a structure built for it. You pay for the roles that move your project and none that don't.</p>
-        </article>
-        <article class="glow">
-          <h3 class="h4">Speed without rework</h3>
-          <p>Quick turnaround is only useful when the data is right the first time. Quality is checked in layers, on the platform, before delivery.</p>
-        </article>
-        <article class="glow">
-          <h3 class="h4">Full transparency</h3>
-          <p>Progress, quality and spend are visible in OpsFlow throughout, so there are no surprises at the end of the month.</p>
-        </article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ───────── INDUSTRIES ───────── -->
-<section class="section" id="industries">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Industries</p>
-      <h2>Built for technology companies. Proven well beyond them.</h2>
-    </div>
-    <div class="inds">
-      <article class="ind"><span>01</span><h3 class="h4">Software &amp; AI</h3><p>LLM fine-tuning for code, math and localization, plus task automation and predictive analytics.</p></article>
-      <article class="ind"><span>02</span><h3 class="h4">Hardware</h3><p>AI-assisted design and manufacturing, cloud compute and local LLM deployment.</p></article>
-      <article class="ind"><span>03</span><h3 class="h4">Retail &amp; e-commerce</h3><p>Catalog data, search, personalization and service automation at volume.</p></article>
-      <article class="ind"><span>04</span><h3 class="h4">Consumer apps</h3><p>Intelligent product experiences built around personalization and automation.</p></article>
-      <article class="ind"><span>05</span><h3 class="h4">Insurance</h3><p>Risk assessment, fraud detection, claims automation and customer service.</p></article>
-      <article class="ind"><span>06</span><h3 class="h4">Financial services</h3><p>Predictive analytics and risk management with compliance at the centre.</p></article>
-      <article class="ind"><span>07</span><h3 class="h4">State &amp; federal government</h3><p>Leaner administrative processes, better public services and stronger cybersecurity.</p></article>
-      <article class="ind ind--cta"><h3 class="h4">Don't see your industry?</h3><p>Most of our programs start with a problem, not a category.</p><a href="#contact">Tell us about it <span class="arr" aria-hidden="true">→</span></a></article>
-    </div>
-  </div>
-</section>
-
-<!-- ───────── SECURITY ───────── -->
-<section class="section section--dark section--sec" id="security">
-  <div class="wrap sec">
-    <div class="sec__copy">
-      <p class="eyebrow eyebrow--light">Security &amp; compliance</p>
-      <h2>Security designed in, not bolted on.</h2>
-      <p class="product__lede">Our clients trust us with unreleased models and sensitive data. Our controls are modelled on practices from government, financial services and cybersecurity, and enforced through automation.</p>
-    </div>
-    <ul class="sec__list">
-      <li><b>Controlled access</b><span>Work is performed in managed environments with role-based access to client material.</span></li>
-      <li><b>Adapts to your stack</b><span>We operate inside your systems and tooling when your requirements call for it.</span></li>
-      <li><b>Automated enforcement</b><span>Policy is applied by the platform, not left to individual judgement.</span></li>
-      <li><b>Audit-ready reporting</b><span>Activity, quality and spend are recorded and reportable for every program.</span></li>
+    <h2><strong>&lt;6%</strong> of applicants are admitted to the BlueAI expert network.</h2>
+    <!-- 100 marks, five left standing. Filled in by main.js; decorative. -->
+    <div class="hundred" id="hundred" aria-hidden="true"></div>
+    <ul>
+      <li><b>Low turnover</b>The people who start your program are there to finish it.</li>
+      <li><b>A structure built for each program</b>You pay for the roles that move your project and none that don’t.</li>
+      <li><b>Fast turnaround, checked in layers</b>Speed only helps when the data is right, so work is reviewed on the platform before it is delivered.</li>
     </ul>
   </div>
 </section>
 
-<!-- ───────── FAQ ───────── -->
-<section class="section" id="faq">
-  <div class="wrap faq">
-    <div class="head head--left">
-      <p class="eyebrow">FAQ</p>
-      <h2>Common questions</h2>
-    </div>
+<!-- ───────── Questions ───────── -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2 class="title-l">Common questions</h2>
     <div class="faq__list">
-      <details>
-        <summary>How do we get started?</summary>
-        <p>Send us a short description of what you're trying to do. We'll set up a consultation, scope the work with you, and come back with a team structure, timeline and price.</p>
-      </details>
-      <details>
-        <summary>Do you work with AI labs or with enterprises?</summary>
-        <p>Both. Our AI data and evaluation work is built for labs and model teams. Our consulting practice works with enterprises and public sector organisations adopting AI in their own operations.</p>
-      </details>
-      <details>
-        <summary>Can we use OpsFlow without your services team?</summary>
-        <p>Talk to us. OpsFlow runs every BlueAI program today, and we're happy to walk you through how it could fit your own operation.</p>
-      </details>
-      <details>
-        <summary>What is your capacity for new work?</summary>
-        <p>We deploy quickly and scale teams up or down with the program. Tell us your volume and timeline and we'll confirm what we can commit to.</p>
-      </details>
-      <details>
-        <summary>How is pricing structured?</summary>
-        <p>Pricing follows the shape of the work: the expertise required, the volume and the turnaround. Because each program is structured individually, you pay for what the project needs and nothing more.</p>
-      </details>
+      <details><summary>How do we get started?<i aria-hidden="true"></i></summary><p>Send us a short description of what you’re trying to do. We’ll set up a consultation, scope the work with you, and come back with a team structure, timeline and price.</p></details>
+      <details><summary>Do you work with AI labs or with enterprises?<i aria-hidden="true"></i></summary><p>Both. Our AI data and evaluation work is built for labs and model teams. Our consulting practice is for enterprises and public sector organizations adopting AI in their own operations.</p></details>
+      <details><summary>Can we use OpsFlow without your services team?<i aria-hidden="true"></i></summary><p>Talk to us. OpsFlow runs every BlueAI program today, and we’re happy to walk you through how it could fit your own operation.</p></details>
+      <details><summary>What is your capacity for new work?<i aria-hidden="true"></i></summary><p>We deploy quickly and scale teams up or down with the program. Tell us your volume and timeline and we’ll confirm what we can commit to.</p></details>
+      <details><summary>How is pricing structured?<i aria-hidden="true"></i></summary><p>Pricing follows the shape of the work: the expertise required, the volume and the turnaround. Because each program is structured individually, you pay for what the project needs and nothing more.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ───────── CONTACT ───────── -->
-<section class="section section--cta" id="contact">
-  <div class="wrap cta">
-    <div class="cta__copy">
-      <p class="eyebrow eyebrow--light">Get in touch</p>
-      <h2>Tell us what you're building.</h2>
-      <p>Whether you need expert data for a model, a partner for an AI initiative, or a look at OpsFlow, we'll get you to the right team.</p>
+<!-- ───────── Security ───────── -->
+<section class="sec on-dark" id="security">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="title-l">How we protect client work.</h2>
+      <p class="lede">Our controls are modeled on practices from government, financial services and cybersecurity, and enforced through automation.</p>
     </div>
-    <!-- Web3Forms: replace YOUR_ACCESS_KEY below with the access key emailed by web3forms.com. The key is public by design. -->
-    <form class="form" id="contactForm" action="https://api.web3forms.com/submit" method="post" novalidate>
-      <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
-      <input type="hidden" name="subject" value="New enquiry from blueai.tech">
-      <input type="hidden" name="from_name" value="BlueAI website">
-      <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div class="form__row">
-        <label>Name<input name="name" type="text" autocomplete="name" required></label>
-        <label>Work email<input name="email" type="email" autocomplete="email" required></label>
+    <ul>
+      <li><b>Controlled access</b>Work is performed in managed environments with role-based access to client material.</li>
+      <li><b>Adapts to your systems</b>We operate inside your systems and tooling when your requirements call for it.</li>
+      <li><b>Automated enforcement</b>Policy is applied by the platform, not left to individual judgment.</li>
+      <li><b>Audit-ready reporting</b>Activity, quality and spend are recorded and reportable for every program.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ───────── Contact ───────── -->
+<section class="contact" id="contact">
+  <div class="contact__in">
+    <div class="cross" aria-hidden="true"><b class="axis ax-l"></b><b class="axis ax-r"></b><b class="axis ax-u"></b><b class="axis ax-d"></b><svg class="star" viewBox="0 0 24 24"><use href="#star"/></svg></div>
+    <div class="wrap contact__grid">
+      <div class="contact__copy on-dark">
+        <h2 class="title-l">Tell us what you’re building.</h2>
+        <p class="lede">Whether you need expert data for a model, a partner for an AI initiative, or a look at OpsFlow, we’ll get you to the right team.</p>
       </div>
-      <div class="form__row">
-        <label>Company<input name="company" type="text" autocomplete="organization"></label>
-        <label>I'm interested in
-          <select name="interest">
-            <option>AI data &amp; evaluation</option>
-            <option>AI consulting</option>
-            <option>OpsFlow</option>
-            <option>Something else</option>
-          </select>
-        </label>
+      <div class="sheet" id="sheet">
+        <!-- Web3Forms: replace YOUR_ACCESS_KEY below with the access key emailed by web3forms.com. The key is public by design. -->
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="post">
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New inquiry from blueai.tech">
+          <input type="hidden" name="from_name" value="BlueAI website">
+          <input class="sr" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="f2">
+            <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name"></span></div>
+            <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><span class="err" id="e-email"></span></div>
+            <div class="field"><label for="f-company">Company <small>(optional)</small></label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
+            <div class="field"><label for="f-interest">I’m interested in</label><select id="f-interest" name="interest"><option>AI data &amp; evaluation</option><option>AI consulting</option><option>OpsFlow</option><option>Something else</option></select></div>
+          </div>
+          <div class="field"><label for="f-msg">What are you working on? <small>(optional)</small></label><textarea id="f-msg" name="message" rows="4"></textarea></div>
+          <button class="btn btn--blue send" type="submit">Send message</button>
+          <p class="fnote" id="formNote" role="status"></p>
+        </form>
+        <div class="done" id="done" hidden>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path d="M15 25l6.5 6.5L34 18"/></svg>
+          <h3 class="title-m" tabindex="-1">Message sent</h3>
+          <p class="lede">We’ll reply to the email address you gave us.</p>
+          <button class="btn btn--sm btn--quiet" type="button" id="again">Send another message</button>
+        </div>
       </div>
-      <label>What are you working on?<textarea name="message" rows="4"></textarea></label>
-      <button class="btn btn--primary" type="submit">Request a consultation <span class="arr" aria-hidden="true">→</span></button>
-      <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
-    </form>
+    </div>
   </div>
 </section>
 
 </main>
 
-<footer class="foot">
-  <div class="wrap foot__in">
-    <div class="foot__brand">
-      <a class="logo logo--foot" href="#top" aria-label="BlueAI home"><span class="logo__word">BlueAI</span><svg class="logo__star" viewBox="0 0 24 24" aria-hidden="true"><path fill="url(#starG)" d="M12 1l2.2 8.8L23 12l-8.8 2.2L12 23l-2.2-8.8L1 12l8.8-2.2z"/></svg></a>
-      <p>Software, AI data and consulting for the teams building AI.</p>
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="foot__in">
+      <div class="foot__brand">
+        <a class="logo" href="#top" aria-label="BlueAI home"><span>BlueAI</span><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg></a>
+        <p>Software, AI data and consulting for the teams building AI.</p>
+      </div>
+      <nav aria-label="Footer">
+        <div><h2>Software</h2><a href="#software">OpsFlow</a><a href="#contact" data-interest="OpsFlow">Request an OpsFlow walkthrough</a></div>
+        <div><h2>AI Services</h2><a href="#services">AI data and evaluation</a><a href="#services">AI consulting</a></div>
+        <div><h2>Company</h2><a href="#clients">Clients</a><a href="#industries">Industries</a><a href="#security">Security</a><a href="#contact">Talk to us</a></div>
+      </nav>
     </div>
-    <div class="foot__cols">
-      <div><p class="foot__h">Software</p><a href="#software">OpsFlow</a><a href="#contact">Request a walkthrough</a></div>
-      <div><p class="foot__h">AI Services</p><a href="#services">AI data &amp; evaluation</a><a href="#services">AI consulting</a></div>
-      <div><p class="foot__h">Company</p><a href="#clients">Clients</a><a href="#industries">Industries</a><a href="#security">Security</a><a href="#contact">Contact</a></div>
+    <div class="foot__legal">
+      <span>© <span id="yr">2026</span> BlueAI. All rights reserved.</span>
+      <span>Company and product names are trademarks of their respective owners.</span>
     </div>
-  </div>
-  <div class="wrap foot__legal">
-    <span>© <span id="yr">2026</span> BlueAI. All rights reserved.</span>
-    <span>Company and product names are trademarks of their respective owners.</span>
   </div>
 </footer>
 
-<script src="main.js"></script>
 </body>
 </html>
