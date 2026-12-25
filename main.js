@@ -83,8 +83,8 @@
   const scale = $('#scale');
   const verdict = $('#verdict');
   const restore = $('#restore');
-  let lastScore = 1;
-  let turn = 1;
+  let lastScore = 0;
+  let turn = 0;
   const readScores = () => {
     let sum = 0;
     $$('.crit', task).forEach((f) => { sum += f.dataset.w * $('input:checked', f).value; });
@@ -115,23 +115,25 @@
     scale.style.setProperty('--turn', 0);
     task.classList.add('unmarked');
     once(scale, () => { readScores(); task.classList.remove('unmarked'); }, 1);
+  } else {
+    readScores();
   }
 
-  /* ── OpsFlow example: four programs, one screen per stage. Invented content, captioned as such. ── */
-  const PROGRAMS = [
+  /* ── OpsFlow example: four projects, one screen per stage. Invented content, captioned as such. ── */
+  const PROJECTS = [
     {
       pct: 82, state: 'on track',
       brief: 'Compare two model versions on multi-step coding problems.',
-      rubric: ['The solution runs and passes its tests', 'The reasoning matches the code', 'Edge cases are handled'],
+      rubric: ['Both solutions are run against the tests', 'The reasoning is compared with the code', 'Edge cases are checked'],
       staff: ['Algorithm and data structure reviewers', 'Systems programming reviewers', 'Evaluation lead'],
-      review: 'Answer B passes its tests, but it does not handle an empty list.', fail: 2,
+      review: 'The grader missed that Answer B fails on an empty list. It goes back.', fail: 2,
       out: ['Graded comparisons', 'Quality report', 'Spend report'],
     },
     {
       pct: 64, state: 'on track',
       brief: 'Write and review instruction data in several languages.',
       rubric: ['The meaning of the source is kept', 'It reads as if a native speaker wrote it', 'The style guide is followed'],
-      staff: ['Native-language writers', 'Localization reviewers', 'Program lead'],
+      staff: ['Native-language writers', 'Localization reviewers', 'Project lead'],
       review: 'The meaning is right, but one phrase reads like a word-for-word translation.', fail: 1,
       out: ['Reviewed dataset', 'Quality report', 'Spend report'],
     },
@@ -145,11 +147,11 @@
     },
     {
       pct: 38, state: 'ramping',
-      brief: 'Sort incoming claims so that adjusters see the urgent ones first.',
-      rubric: ['Urgent claims are flagged', 'Personal data stays protected', 'The reason for each priority is stated'],
-      staff: ['Insurance domain specialist', 'Model engineer', 'Delivery lead'],
-      review: 'The priority is right, but the reason needs to name the missing document.', fail: 2,
-      out: ['Fine-tuned model', 'Evaluation report', 'Spend report'],
+      brief: 'Sort incoming support requests so that agents see the urgent ones first.',
+      rubric: ['Urgent requests are flagged', 'Personal data stays protected', 'The reason for each priority is stated'],
+      staff: ['Customer support specialist', 'Model engineer', 'Delivery lead'],
+      review: 'The priority is right, but the reason does not say which service is down.', fail: 2,
+      out: ['Fine-tuned model, first version', 'Evaluation report', 'Spend report'],
     },
   ];
   const intro = (title, text) => `<h3 class="in" style="--i:0">${title}</h3><p class="big in" style="--i:1">${text}</p>`;
@@ -157,15 +159,15 @@
   const list = (items, status = () => '') => `<ul>${items.map((x, i) => `<li class="in" style="--i:${i + 3}"><span>${x}</span>${status(i)}</li>`).join('')}</ul>`;
   const tag = (cls, text) => `<span class="${cls}">${text}</span>`;
   const STAGES = [
-    (p) => intro('Program brief', p.brief) + label('Rubric') + list(p.rubric),
-    (p) => intro('Team', 'Vetted specialists, matched to the brief.') + label('Roles on this program')
-      + list(p.staff, (i) => (i ? tag('ok', 'Matched') : tag('', 'Starting'))),
+    (p) => intro('Project brief', p.brief) + label('Rubric') + list(p.rubric),
+    (p) => intro('Team', 'Experts matched to the brief.') + label('Roles on this project')
+      + list(p.staff, () => tag('ok', 'Assigned')),
     (p) => intro('Task board', `${p.pct}% of tasks complete, ${p.state}.`)
       + `<div class="cells in" style="--i:2" aria-hidden="true">${Array.from({ length: 100 }, (_, i) => `<i${i < p.pct ? ' class="f"' : ''}></i>`).join('')}</div>`
-      + '<p class="cap in" style="--i:3">Each square is one hundredth of the work.</p>',
+      + '<p class="cap in" style="--i:3">Each square is 1% of the tasks.</p>',
     (p) => intro('Review of one task', p.review) + label('Rubric check')
-      + list(p.rubric, (i) => (i === p.fail ? tag('back', 'Sent back') : tag('ok', 'Pass'))),
-    (p) => intro('Delivery', 'What the program produced, how it was checked and what it cost.') + label('In this delivery')
+      + list(p.rubric, (i) => (i === p.fail ? tag('back', 'Needs work') : tag('ok', 'Pass'))),
+    (p) => intro('Delivery', 'What this batch contains, how it was checked and what it cost.') + label('In this batch')
       + list(p.out, (i) => (i < 2 ? tag('ok', 'Ready to download') : tag('', 'Emailed on schedule'))),
   ];
   const LAST = STAGES.length - 1;
@@ -175,11 +177,11 @@
   const view = $('#view');
   const progs = $('#progs');
   let timer = null;
-  let program = 0;
+  let project = 0;
   let stage = LAST;
   const stop = () => { clearInterval(timer); timer = null; };
   const paint = () => {
-    view.innerHTML = STAGES[stage](PROGRAMS[program]);
+    view.innerHTML = STAGES[stage](PROJECTS[project]);
     view.setAttribute('aria-labelledby', `t${stage}`);
   };
   const goTo = (i) => {
@@ -197,8 +199,8 @@
   ['click', 'focusin'].forEach((type) => [pipe, $('#opsv')].forEach((el) => el.addEventListener(type, takeOver)));
   progs.addEventListener('change', (e) => {
     takeOver();
-    program = Number(e.target.value);
-    progs.style.setProperty('--r', program);
+    project = Number(e.target.value);
+    progs.style.setProperty('--r', project);
     paint();
   });
   tabs.forEach((t, i) => {
@@ -213,9 +215,9 @@
       tabs[to].focus();
     });
   });
-  // Browsers can restore a chosen program after a reload; start from whatever is checked.
-  program = Number($('input:checked', progs).value);
-  progs.style.setProperty('--r', program);
+  // Browsers can restore a chosen project after a reload; start from whatever is checked.
+  project = Number($('input:checked', progs).value);
+  progs.style.setProperty('--r', project);
   goTo(autoplay ? 0 : LAST);
   if (autoplay) {
     once($('.tabs'), () => {
